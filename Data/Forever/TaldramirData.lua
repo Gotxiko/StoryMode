@@ -44,7 +44,7 @@ SM.ForeverTaldramirData = {
     achievements = {},
     color = { 0.52, 0.80, 0.56 },
     icon = 7957679,  -- Taldramir, the Whispering Wood (item 266153)
-    adventureCoverTexture = 7963779,  -- Kalimdor's loading screen: Hyjal Summit has none in the client yet
+    adventureCoverTexture = 7963778,  -- Hyjal Summit's loading screen: Nordrassil above the summit
     adventureCoverTexCoords = { 0, 1, 0.1592, 0.8408 },  -- the picture, between its transparent bands
     adventureCoverIsLoadingScreen = true,
 

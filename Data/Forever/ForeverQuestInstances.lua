@@ -374,6 +374,7 @@ SM.ForeverQuestInstances = {
     [92489] = 16544,  -- City of Dalaran
     [92753] = 1581,  -- The Deadmines
     [92819] = 1581,  -- The Deadmines
+    [93314] = 16597,  -- Hyjal Summit
     [93404] = 2100,  -- Maraudon
     [93680] = 16544,  -- City of Dalaran
     [94789] = 491,  -- Razorfen Kraul
@@ -459,4 +460,6 @@ SM.ForeverQuestInstances = {
     [98815] = 16732,  -- Excavation Site: Wetlands
     [98830] = 2557,  -- Dire Maul
     [99435] = 2159,  -- Onyxia's Lair
+    [99600] = 16597,  -- Hyjal Summit
+    [99602] = 16597,  -- Hyjal Summit
 }

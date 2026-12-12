@@ -17,7 +17,7 @@ SM.ForeverMountHyjalData = {
     achievements = {},
     color = { 0.38, 0.60, 0.36 },
     icon = "Interface\\Icons\\Spell_Nature_Tranquility",
-    adventureCoverTexture = 7963779,  -- Kalimdor's loading screen: Hyjal has none of its own
+    adventureCoverTexture = 7963778,  -- Hyjal Summit's loading screen: Nordrassil above the summit
     adventureCoverTexCoords = { 0, 1, 0.1592, 0.8408 },  -- the picture, between its transparent bands
     adventureCoverIsLoadingScreen = true,
 
