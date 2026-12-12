@@ -19,6 +19,8 @@ SM.AlthalaxxData = {
     portraitDisplayID = 4413,
     adventureCoverTexture = 131823, -- Blackfathom Deeps loading screen; closest dark Night Elf ruin art
     adventureCoverIsLoadingScreen = true,
+    -- WoW Forever's Barrow Deeps: a night elf tower in the gloom, like Althalaxx's.
+    foreverCover = { texture = 7963774, texCoords = { 0, 1, 0.1592, 0.8408 } },
 
     startQuest = { id = 965, name = "The Tower of Althalaxx", npc = "Sentinel Elissa Starbreeze", location = "Auberdine, Darkshore" },
     startMapID = 62,

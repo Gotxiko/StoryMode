@@ -18,6 +18,8 @@ SM.LinkenData = {
     portraitDisplayID = 8012,
     adventureCoverTexture = 131863, -- Raid loading screen: shared Classic/TBC adventure cover
     adventureCoverIsLoadingScreen = true,
+    -- WoW Forever's Shaper's Terrace: the dungeon in Un'Goro Crater, where the story starts.
+    foreverCover = { texture = 7963783, texCoords = { 0, 1, 0.1592, 0.8408 } },
 
     startQuest = { id = 3844, name = "It's a Secret to Everybody", npc = "A Wrecked Raft", location = "the Marshlands, Un'Goro Crater" },
     startMapID = 78,
