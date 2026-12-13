@@ -1,7 +1,7 @@
 local addonName, SM = ...
 
 -- =============================================================================
--- WoW Forever: The Champion of the Banshee Queen
+-- WoW Forever: The Banshee's Champion
 -- Nathanos Blightcaller at Marris Stead, from both sides: the Horde earns
 -- his respect, the Alliance finds out who he is.
 -- =============================================================================
@@ -19,7 +19,8 @@ local addonName, SM = ...
 -- frame (see foreverRedrawnMaps in Compatibility.lua).
 
 SM.ForeverBansheeChampionData = {
-    title = "The Champion of the Banshee Queen",
+    id = "the-champion-of-the-banshee-queen",  -- from its earlier title, "The Champion of the Banshee Queen": saved progress and share links use it
+    title = "The Banshee's Champion",  -- short enough for the story list card
     description = "Nathanos Blightcaller was among the first champions of Lady Sylvanas Windrunner. These days he lives on a ruined farm in the Eastern Plaguelands with his hounds, and he doesn't care for visitors.\n\nThe Horde comes to earn his respect. The Alliance comes to find out who he is.",
     descriptionHorde = "Nathanos Blightcaller was among the first champions of Lady Sylvanas Windrunner. These days he lives on a ruined farm in the Eastern Plaguelands with his hounds, and he doesn't care for visitors.\n\nLady Sylvanas thinks you should meet him.",
     descriptionAlliance = "Nathanos Marris was the first human ranger lord, and the last. Stormwind believes he fell defending Lordaeron, somewhere in what is now the Eastern Plaguelands.\n\nSI:7 sent agents to make sure. They found something out there, and it has a name: the Blightcaller.",
