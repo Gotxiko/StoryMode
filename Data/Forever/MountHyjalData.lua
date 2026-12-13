@@ -3,7 +3,8 @@ local addonName, SM = ...
 -- =============================================================================
 -- WoW Forever: The Dying God
 -- A dying Wild God, a corrupted branch of Nordrassil and the druid who stole a god's power.
--- It ends in the Hyjal Summit raid, with the Wild King.
+-- It ends in two raids: Hyjal Summit, with the Wild King, and the Barrow
+-- Deeps, the night elves' prisons beneath the mountain.
 -- =============================================================================
 
 SM.ForeverMountHyjalData = {
@@ -39,6 +40,8 @@ SM.ForeverMountHyjalData = {
         ["Marrosis"] = { mapID = 2482, x = 0.2700, y = 0.5020, location = "Mourning's Rest, Mount Hyjal" },
         ["Skylord Omnuron"] = { mapID = 2482, x = 0.5420, y = 0.6380, location = "Shrine of Aviana, Mount Hyjal" },
         ["Tiala Whitemane"] = { mapID = 2482, x = 0.6880, y = 0.5040, location = "Summit of Eternity, Mount Hyjal" },
+        ["Thera Duskwhisper"] = { mapID = 1452, x = 0.5280, y = 0.4040, location = "outside the Barrow Deeps, Winterspring" },
+        ["Nelanna Keeneye"] = { mapID = 1452, x = 0.5280, y = 0.4040, location = "outside the Barrow Deeps, Winterspring" },
     },
 
     npcDisplayIDs = {
@@ -57,6 +60,8 @@ SM.ForeverMountHyjalData = {
         ["Marrosis"] = 144961,
         ["Skylord Omnuron"] = 32245,
         ["Tiala Whitemane"] = 32086,
+        ["Thera Duskwhisper"] = 145525,
+        ["Nelanna Keeneye"] = 144275,
     },
 
     chapters = {
@@ -156,6 +161,28 @@ SM.ForeverMountHyjalData = {
                 { id = 93314, name = "The Gods of the Summit", npc = "Jereman", location = "inside Hyjal Summit, Mount Hyjal", mapID = 2482, x = 0.8900, y = 0.3200, instance = "raid", gameVersions = { forever = true } },
                 { id = 99600, name = "The Darkness Below", npc = "Jereman", location = "inside Hyjal Summit, Mount Hyjal", mapID = 2482, x = 0.8900, y = 0.3200, instance = "raid", gameVersions = { forever = true } },
                 { id = 99602, name = "The Wild King Must Die", npc = "Jereman", location = "inside Hyjal Summit, Mount Hyjal", mapID = 2482, x = 0.8900, y = 0.3200, instance = "raid", gameVersions = { forever = true } },
+            },
+        },
+        -- The Barrow Deeps, the Watchers' prisons under Mount Hyjal (10 players,
+        -- open since December 9, 2026). Its entrances are in Mount Hyjal (70.0
+        -- 62.0), Winterspring (52.8 40.4, where the Watchers stand) and Blackmaw
+        -- Hold. The first five bosses drop the shards of the Corrupted Gemstone,
+        -- which starts Secret of the Barrow Deeps; the second step needs an
+        -- Intricate Filigree from Nelanna Keeneye (Honored with the Watchers) and
+        -- makes the key to the sealed back of the raid. Wowhead calls that step
+        -- Alliance only, but Thera serves both factions and has no Horde
+        -- version, so the chapter shows it to both. Texts from Wowhead and the
+        -- client's quest cache; the raid was days old when this was written.
+        {
+            chapter = "The Barrow Deeps",
+            requiredLevel = 60,
+            summary = "Under Mount Hyjal lie the Barrow Deeps, the prisons of the night elves, and something down there has locked out the very jailers who guard them. Thera Duskwhisper of the Watchers keeps vigil at the Winterspring entrance. Gather a raid and go where she can't.",
+            recap = "Under Mount Hyjal lies a maze of night elf prisons called the Barrow Deeps, kept by the Watchers. Lately the Watchers couldn't get in. Something had turned their own wards against them.\n\nSo we went down without them. Five of the things we fought down there carried shards of the same corrupted gem. I fitted them together and showed Thera Duskwhisper, and she recoiled as if I'd handed her something rotten. It showed how far her sisters had fallen, she said. It might also be how she rooted them out.\n\nThat meant a key, made from the gem with arcanite, an eternal essence and a filigree that Nelanna Keeneye sells only to friends of the Watchers, which took me a while to become. Thera forged it. The sealed door at the back of the Deeps is open to us now, and I'm told that counts as good news.",
+            quests = {
+                { id = 97267, name = "Unsullied Owl Statuette", startItem = 275985, location = "inside the Barrow Deeps, Winterspring", mapID = 1452, x = 0.5280, y = 0.4040, instance = "raid", optional = true, gameVersions = { forever = true }, recap = "Down in the Deeps I found a stone owl with sapphires for eyes, still humming with a little magic. The Watchers would want it, so I brought it to Thera Duskwhisper. Honestly, I was glad to stop being stared at." },
+                { id = 96265, name = "Secret of the Barrow Deeps", startItem = 277154, location = "inside the Barrow Deeps, Winterspring", mapID = 1452, x = 0.5280, y = 0.4040, instance = "raid", gameVersions = { forever = true } },
+                { id = 97235, name = "A Ring of Gems", npc = "Nelanna Keeneye", optional = true, gameVersions = { forever = true }, recap = "Nelanna Keeneye, the Watchers' quartermaster, was making rings for their ranks and had the gems but not the metal. I brought her eight enchanted thorium bars and got first pick of the rings. From a quartermaster, that's practically a hug." },
+                { id = 96266, name = "Secret of the Barrow Deeps", npc = "Thera Duskwhisper", gameVersions = { forever = true } },
             },
         },
     },

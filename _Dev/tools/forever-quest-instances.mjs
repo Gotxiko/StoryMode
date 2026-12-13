@@ -36,9 +36,11 @@ const db2 = (table) => wagoTable(root, table, build);
 // Dungeon and raid areas: the area a dungeon map names, and every area on it.
 const maps = await db2("Map");
 const areas = new Map((await db2("AreaTable")).map((a) => [Number(a.ID), a]));
-// wago.tools has no row for Hyjal Summit's area: the client gets it as a
-// hotfix. Read from the client's hotfix cache (build 71346, December 2026).
+// wago.tools has no row for the areas of Hyjal Summit or the Barrow Deeps:
+// the client gets them as hotfixes. Read from the client's hotfix cache
+// (build 71346, December 2026).
 if (!areas.has(16597)) areas.set(16597, { ID: "16597", AreaName_lang: "Hyjal Summit", ContinentID: "2981", ParentAreaID: "0" });
+if (!areas.has(16871)) areas.set(16871, { ID: "16871", AreaName_lang: "The Barrow Deeps", ContinentID: "3052", ParentAreaID: "0" });
 const instanceMaps = new Map(maps.filter((m) => m.InstanceType === "1" || m.InstanceType === "2").map((m) => [Number(m.ID), m]));
 const topOf = (area) => { let a = area; while (a && Number(a.ParentAreaID)) a = areas.get(Number(a.ParentAreaID)) || null; return a || area; };
 const instance = new Map();   // area ID -> main area ID of its dungeon
@@ -231,7 +233,8 @@ for (const chapter of chapters) {
 // Pyron, 4262, names the Depths). The Dreadsteed's ritual "happens in ...
 // Dire Maul". A Proper String's Mature Black Dragon Sinew drops from Onyxia.
 // The Gods of the Summit series is given inside Hyjal Summit, a raid the
-// default build's Map table doesn't have yet.
+// default build's Map table doesn't have yet; the Barrow Deeps' map names no
+// area, and two of its quests start from items dropped inside.
 const BY_HAND = new Map([
   [7490, 2159],  // Victory for the Horde: Onyxia's Lair
   [7495, 2159],  // Victory for the Alliance: Onyxia's Lair
@@ -241,6 +244,8 @@ const BY_HAND = new Map([
   [93314, 16597],  // The Gods of the Summit: Hyjal Summit
   [99600, 16597],  // The Darkness Below: Hyjal Summit
   [99602, 16597],  // The Wild King Must Die: Hyjal Summit
+  [96265, 16871],  // Secret of the Barrow Deeps: the Corrupted Gemstone, from its bosses
+  [97267, 16871],  // Unsullied Owl Statuette: dropped in the Barrow Deeps
 ]);
 const storyIDs = new Set(chapters.flatMap((c) => c.ids.flat()));
 for (const [id, area] of BY_HAND) if (storyIDs.has(id)) result.set(id, area);
